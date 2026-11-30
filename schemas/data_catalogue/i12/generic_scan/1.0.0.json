@@ -108,6 +108,8 @@
         "cam1_x": {
           "title": "cam1_x",
           "type": "number",
+          "minimum": 25,
+          "maximum": 330,
           "nexus_path": [
             "/entry1/before_scan/cam1/cam1_x"
           ]
@@ -131,6 +133,20 @@
           "type": "number",
           "nexus_path": [
             "/entry1/before_scan/mc2/mc2_z"
+          ]
+        },
+        "tomoflyer_eh2": {
+          "title": "tomoflyer_eh2",
+          "type": "string",
+          "nexus_path": [
+            "/entry1/instrument/tomoflyer_eh2/local_name"
+          ]
+        },
+        "t3_m1z": {
+          "title": "t3_m1z",
+          "type": "number",
+          "nexus_path": [
+            "/entry1/before_scan/t3/t3_m1z"
           ]
         }
       }
@@ -190,10 +206,12 @@
         "energy_est": -70000000,
         "tomography_command": "dolor",
         "tomography_shutter": "dolor",
-        "cam1_x": -70000000,
+        "cam1_x": 70.75,
         "cam_model": "dolor",
         "scan_title": "dolor",
         "mc2_z": -70000000,
+        "tomoflyer_eh2": "dolor",
+        "t3_m1z": -70000000,
         "scan_command": "dolor"
       },
       "sample_parameters": {

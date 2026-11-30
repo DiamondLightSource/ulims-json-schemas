@@ -36,6 +36,8 @@
                 "cam1_x": {
                     "title": "cam1_x",
                     "type": "number",
+                    "minimum": 25,
+                    "maximum": 330,
                     "nexus_path": ["/entry1/before_scan/cam1/cam1_x"]
                 },
                 "cam_model": {
@@ -52,6 +54,16 @@
                     "title": "Monochromator Spacing",
                     "type": "number",
                     "nexus_path": ["/entry1/before_scan/mc2/mc2_z"]
+                },
+                "tomoflyer_eh2": {
+                    "title": "tomoflyer_eh2",
+                    "type": "string",
+                    "nexus_path": ["/entry1/instrument/tomoflyer_eh2/local_name"]
+                },
+                "t3_m1z": {
+                    "title": "t3_m1z",
+                    "type": "number",
+                    "nexus_path": ["/entry1/before_scan/t3/t3_m1z"]
                 }
             }
         },
