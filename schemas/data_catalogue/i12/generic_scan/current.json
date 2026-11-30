@@ -36,6 +36,8 @@
                 "cam1_x": {
                     "title": "cam1_x",
                     "type": "number",
+                    "minimum": 25,
+                    "maximum": 330,
                     "nexus_path": ["/entry1/before_scan/cam1/cam1_x"]
                 },
                 "cam_model": {
