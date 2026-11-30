@@ -18,7 +18,7 @@ signals and `npm run build-all` which says which contains
 the $id to be looked for. Like below.
 
 
-## Process
+## Process 
 
 ```
 git rm -r schemas/data_catalogue/shared/
@@ -26,6 +26,11 @@ rm 'schemas/data_catalogue/shared/imaging/sample_common/1.0.0.json'
 rm 'schemas/data_catalogue/shared/imaging/sample_common/current.json'
 rm 'schemas/data_catalogue/shared/imaging/scan_common/1.0.0.json'
 rm 'schemas/data_catalogue/shared/imaging/scan_common/current.json'
+
+# These schemas have new releases so remove old version.
+rm 'schemas/data_catalogue/i08/generic_scan/1.0.0.json'
+rm 'schemas/data_catalogue/i08-1/generic_scan/1.0.0.json'
+rm 'schemas/data_catalogue/i14/mapping_scan/2.0.0.json
 ```
 
 ### Result of check
