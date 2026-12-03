@@ -1,15 +1,15 @@
 {
-  "title": "data_catalogue/i14/mapping_scan",
-  "description": "Mapping scan on I14",
-  "$id": "/data_catalogue/i14/mapping_scan/2.0.0",
+  "title": "data_catalogue/i13-1/generic_scan",
+  "description": "Generic scan on I13-1",
+  "$id": "/data_catalogue/i13-1/generic_scan/1.0.0",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
   "additionalProperties": false,
   "properties": {
     "scan_common": {
-      "title": "data_catalogue/shared/imaging/scan_common",
+      "title": "data_catalogue/_shared/imaging/scan_common",
       "description": "Schema containing fields common to several imaging beamlines",
-      "$id": "/data_catalogue/shared/imaging/scan_common/1.0.0",
+      "$id": "/data_catalogue/_shared/imaging/scan_common/2.0.0",
       "$schema": "http://json-schema.org/draft-07/schema#",
       "type": "object",
       "additionalProperties": false,
@@ -53,6 +53,14 @@
             "/entry1/diamond_scan/entry_identifier",
             "/entry1/entry_identifier"
           ]
+        },
+        "synchrotron_current": {
+          "title": "Synchrotron Current",
+          "type": "number",
+          "nexus_path": [
+            "/entry/instrument/source/current",
+            "/entry1/instrument/source/current"
+          ]
         }
       },
       "examples": [
@@ -60,14 +68,15 @@
           "end_time": "2021-01-01T00:00:00.0Z",
           "scan_request": "dolor",
           "scan_number": -70000000,
+          "synchrotron_current": -70000000,
           "start_time": "2021-01-01T00:00:00.0Z"
         }
       ]
     },
     "sample_common": {
-      "title": "data_catalogue/shared/imaging/sample_common",
+      "title": "data_catalogue/_shared/imaging/sample_common",
       "description": "Schema containing fields common to several imaging beamlines",
-      "$id": "/data_catalogue/shared/imaging/sample_common/1.0.0",
+      "$id": "/data_catalogue/_shared/imaging/sample_common/1.0.0",
       "$schema": "http://json-schema.org/draft-07/schema#",
       "type": "object",
       "additionalProperties": false,
@@ -95,38 +104,21 @@
           "title": "Photon Energy",
           "type": "number",
           "nexus_path": [
-            "/entry/instrument/DCM/dcm_energy",
-            "/entry1/instrument/DCM/dcm_energy"
+            "/entry/instrument/qcm/qcm_energy"
           ]
         },
-        "rotation": {
-          "title": "Sample Rotation",
-          "type": "number",
+        "scan_command": {
+          "title": "Scan Command",
+          "type": "string",
           "nexus_path": [
-            "/entry/instrument/sample/sample_rot",
-            "/entry1/instrument/sample/sample_rot"
-          ]
-        }
-      }
-    },
-    "optical_configurations": {
-      "title": "Optical Configurations",
-      "type": "object",
-      "properties": {
-        "slit_size_x": {
-          "title": "Slit Size X",
-          "type": "number",
-          "nexus_path": [
-            "/entry/instrument/S3/s3_x_size",
-            "/entry1/instrument/S3/s3_x_size"
+            "/entry1/scan_command"
           ]
         },
-        "slit_size_y": {
-          "title": "Slit Size Y",
-          "type": "number",
+        "scan_title": {
+          "title": "Scan Title",
+          "type": "string",
           "nexus_path": [
-            "/entry/instrument/S3/s3_y_size",
-            "/entry1/instrument/S3/s3_y_size"
+            "/entry1/title"
           ]
         }
       }
@@ -138,17 +130,15 @@
         "name": "dolor"
       },
       "scan_parameters": {
-        "rotation": -70000000,
+        "scan_command": "dolor",
+        "scan_title": "dolor",
         "photon_energy": -70000000
-      },
-      "optical_configurations": {
-        "slit_size_y": -70000000,
-        "slit_size_x": -70000000
       },
       "scan_common": {
         "end_time": "2021-01-01T00:00:00.0Z",
         "scan_request": "dolor",
         "scan_number": -70000000,
+        "synchrotron_current": -70000000,
         "start_time": "2021-01-01T00:00:00.0Z"
       }
     }
