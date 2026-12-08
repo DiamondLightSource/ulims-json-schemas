@@ -12,8 +12,8 @@
       "title": "Volume (μL)",
       "description": "Volume of buffer in μL",
       "type": "number",
-      "minimum": 20.0,
-      "maximum": 1500.0
+      "minimum": 20,
+      "maximum": 1500
     },
     "composition": {
       "title": "Composition",
@@ -29,7 +29,8 @@
   "examples": [
     {
       "volume": 242,
-      "notes": "dolor"
+      "notes": "dolor",
+      "composition": "dolor"
     }
   ]
 }

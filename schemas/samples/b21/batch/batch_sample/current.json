@@ -4,7 +4,9 @@
   "title": "samples/b21/batch/batch_sample",
   "type": "object",
   "additionalProperties": false,
-  "required": ["volume"],
+  "required": [
+    "volume"
+  ],
   "properties": {
     "volume": {
       "title": "Volume (μL)",
@@ -24,5 +26,12 @@
       "description": "Any further notes about the sample",
       "type": "string"
     }
-  }
+  },
+  "examples": [
+    {
+      "volume": 32,
+      "notes": "dolor",
+      "concentration": 100
+    }
+  ]
 }

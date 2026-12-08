@@ -30,7 +30,8 @@
   "examples": [
     {
       "volume": 32,
-      "notes": "dolor"
+      "notes": "dolor",
+      "concentration": 100
     }
   ]
 }
