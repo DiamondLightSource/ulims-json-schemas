@@ -1,7 +1,7 @@
 {
-  "$id": "/samples/b21/batch/batch_experiment/0.1.0",
+  "$id": "/samples/b21/batch/batch_sample/0.1.0",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "samples/b21/batch/batch_experiment",
+  "title": "samples/b21/batch/batch_sample",
   "type": "object",
   "additionalProperties": false,
   "required": ["volume"],
@@ -12,6 +12,12 @@
       "type": "number",
       "minimum": 20.0,
       "maximum": 100.0
+    },
+    "concentration": {
+      "title": "Concentration (mg/mL)",
+      "description": "Concentration of sample in mg/mL",
+      "type": "number",
+      "exclusiveMinimum": 0
     },
     "notes": {
       "title": "Notes",

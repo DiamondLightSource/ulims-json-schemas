@@ -9,11 +9,16 @@
   ],
   "properties": {
     "volume": {
-      "title": "Volume (mL)",
-      "description": "Volume of buffer in mL",
+      "title": "Volume (μL)",
+      "description": "Volume of buffer in μL",
       "type": "number",
-      "minimum": 0.02,
-      "maximum": 1.5
+      "minimum": 20.0,
+      "maximum": 1500.0
+    },
+    "composition": {
+      "title": "Composition",
+      "description": "Buffering agent, composition, salt, pH (e.g. 50mM Tris pH7.4, 150mM NaCl, 2% sucrose)",
+      "type": "string"
     },
     "notes": {
       "title": "Notes",
@@ -23,7 +28,7 @@
   },
   "examples": [
     {
-      "volume": 0.242,
+      "volume": 242,
       "notes": "dolor"
     }
   ]
