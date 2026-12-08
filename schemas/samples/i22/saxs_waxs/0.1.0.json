@@ -1,0 +1,87 @@
+{
+  "title": "samples/i22/saxs_waxs",
+  "description": "A sample or background in a sample holder for automated SAXS/WAXS collection on I22.",
+  "$id": "/samples/i22/saxs_waxs/0.1.0",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "sample_type",
+    "signal",
+    "long_life"
+  ],
+  "properties": {
+    "sample_type": {
+      "title": "Sample Type",
+      "description": "Whether this is a sample or a background.",
+      "type": "string",
+      "enum": [
+        "sample",
+        "background"
+      ]
+    },
+    "background_for": {
+      "title": "Background For",
+      "description": "If this is a background, the positions in the sample holder of the samples it is the background for. One background can be used for multiple samples.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minLength": 1
+      }
+    },
+    "signal": {
+      "title": "Signal",
+      "description": "Whether the sample gives an isotropic or anisotropic scattering signal.",
+      "type": "string",
+      "enum": [
+        "isotropic",
+        "anisotropic"
+      ]
+    },
+    "long_life": {
+      "title": "Long-life Sample",
+      "description": "True if the sample is long-life and should be kept; false if it is to be discarded after measurement.",
+      "type": "boolean"
+    }
+  },
+  "examples": [
+    {
+      "sample_type": "sample",
+      "signal": "isotropic",
+      "long_life": false
+    },
+    {
+      "sample_type": "background",
+      "background_for": [
+        12,
+        13
+      ],
+      "signal": "isotropic",
+      "long_life": false
+    }
+  ],
+  "if": {
+    "required": [
+      "sample_type"
+    ],
+    "properties": {
+      "sample_type": {
+        "const": "background"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "background_for"
+    ]
+  },
+  "else": {
+    "not": {
+      "required": [
+        "background_for"
+      ]
+    }
+  }
+}
