@@ -1,7 +1,8 @@
 {
-  "$id": "/experiment_definition/b21/batch/0.1.0",
+  "$id": "/experiment_definition/b21/batch/0.1.1",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "experiment_definition/b21/batch",
+  "type": "object",
   "description": "A batch collection using the robot on B21.",
   "required": [
     "offline_storage_temperature",
