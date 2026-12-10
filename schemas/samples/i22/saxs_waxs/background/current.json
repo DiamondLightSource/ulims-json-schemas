@@ -8,6 +8,11 @@
     "required": [
         "background_for"
     ],
+    "allOf": [
+        {
+            "$ref": "/samples/i22/saxs_waxs/_shared/common/0.1.0.json"
+        }
+    ],
     "properties": {
         "background_for": {
             "title": "Background For",
@@ -21,11 +26,6 @@
             "uniqueItems": true
         }
     },
-    "allOf": [
-        {
-            "$ref": "/samples/i22/saxs_waxs/_shared/common/0.1.0.json"
-        }
-    ],
     "examples": [
         {
             "background_for": [
