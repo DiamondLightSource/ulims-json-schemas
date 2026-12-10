@@ -1,0 +1,50 @@
+{
+  "title": "experiment_definition/i22/saxs_waxs",
+  "description": "An automated SAXS/WAXS data collection on I22.",
+  "$id": "/experiment_definition/i22/saxs_waxs/0.1.0",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "energy",
+    "q_min",
+    "q_max"
+  ],
+  "properties": {
+    "energy": {
+      "title": "Energy (keV)",
+      "description": "X-ray energy in keV. Fixed for each automated run time slot.",
+      "type": "number",
+      "minimum": 7,
+      "maximum": 20
+    },
+    "q_min": {
+      "title": "Q-min (nm⁻¹)",
+      "description": "Minimum momentum transfer for this collection, in inverse nanometres.",
+      "type": "number",
+      "minimum": 0.04,
+      "maximum": 32
+    },
+    "q_max": {
+      "title": "Q-max (nm⁻¹)",
+      "description": "Maximum momentum transfer for this collection, in inverse nanometres.",
+      "type": "number",
+      "minimum": 0.04,
+      "maximum": 32
+    },
+    "comment": {
+      "title": "Comment",
+      "description": "Add a comment to this experiment definition, to provide additional information or context. The comment will have no impact on the experiment definition itself, and is purely for informational purposes.",
+      "type": "string",
+      "default": "",
+      "maxLength": 1000
+    }
+  },
+  "examples": [
+    {
+      "energy": 8.95,
+      "q_min": 4.834,
+      "q_max": 6.9,
+      "comment": ""
+    }
+  ]
+}
