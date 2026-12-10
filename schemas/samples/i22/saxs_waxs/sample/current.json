@@ -1,0 +1,19 @@
+{
+    "$id": "/samples/i22/saxs_waxs/sample/0.1.0",
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "samples/i22/saxs_waxs/sample",
+    "description": "A sample to be measured by automated SAXS/WAXS on I22.",
+    "type": "object",
+    "additionalProperties": false,
+    "allOf": [
+        {
+            "$ref": "/samples/i22/saxs_waxs/_shared/common/0.1.0.json"
+        }
+    ],
+    "examples": [
+        {
+            "signal": "isotropic",
+            "long_life": false
+        }
+    ]
+}

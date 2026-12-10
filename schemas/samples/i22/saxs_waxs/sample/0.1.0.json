@@ -1,0 +1,34 @@
+{
+  "title": "samples/i22/saxs_waxs/sample",
+  "description": "A sample to be measured by automated SAXS/WAXS on I22.",
+  "$id": "/samples/i22/saxs_waxs/sample/0.1.0",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "signal",
+    "long_life"
+  ],
+  "properties": {
+    "signal": {
+      "title": "Signal",
+      "description": "Whether the item gives an isotropic or anisotropic scattering signal.",
+      "type": "string",
+      "enum": [
+        "isotropic",
+        "anisotropic"
+      ]
+    },
+    "long_life": {
+      "title": "Long-life Sample",
+      "description": "True if the item is long-life and should be kept; false if it is to be discarded after measurement.",
+      "type": "boolean"
+    }
+  },
+  "examples": [
+    {
+      "signal": "isotropic",
+      "long_life": false
+    }
+  ]
+}

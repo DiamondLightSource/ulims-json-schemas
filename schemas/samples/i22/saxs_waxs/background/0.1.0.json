@@ -1,0 +1,50 @@
+{
+  "title": "samples/i22/saxs_waxs/background",
+  "description": "A background measured by automated SAXS/WAXS on I22 and subtracted from one or more samples.",
+  "$id": "/samples/i22/saxs_waxs/background/0.1.0",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "background_for",
+    "long_life",
+    "signal"
+  ],
+  "properties": {
+    "background_for": {
+      "title": "Background For",
+      "description": "The positions in the sample holder of the samples this is the background for. One background can be used for multiple samples.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "signal": {
+      "title": "Signal",
+      "description": "Whether the item gives an isotropic or anisotropic scattering signal.",
+      "type": "string",
+      "enum": [
+        "isotropic",
+        "anisotropic"
+      ]
+    },
+    "long_life": {
+      "title": "Long-life Sample",
+      "description": "True if the item is long-life and should be kept; false if it is to be discarded after measurement.",
+      "type": "boolean"
+    }
+  },
+  "examples": [
+    {
+      "background_for": [
+        12,
+        13
+      ],
+      "signal": "isotropic",
+      "long_life": false
+    }
+  ]
+}
