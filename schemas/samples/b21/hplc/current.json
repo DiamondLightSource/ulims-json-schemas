@@ -1,9 +1,11 @@
 {
-    "$id": "/samples/b21/hplc/1.0.0",
+    "$id": "/samples/b21/hplc/1.1.0",
     "$schema": "http://json-schema.org/draft-07/schema#",
     "title": "samples/b21/hplc",
+    "description": "Deprecated.",
     "type": "object",
     "additionalProperties": false,
+    "x-deprecated": true,
     "required": [
       "barcode",
       "position",
